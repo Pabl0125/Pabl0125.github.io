@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Pablo Araújo",
+    "description": "Portfolio personal de Pablo Araújo Rodríguez."
+  },
+  "controls": {
+    "switchToDark": "Cambiar a tema oscuro",
+    "switchToLight": "Cambiar a tema claro",
+    "switchLanguage": "Switch to English"
+  },
+  "profile": {
+    "name": "Pablo Araújo",
+    "handle": "@Pabl0125",
+    "subtitle": "estudiante de ingeniería informática",
+    "bio": "",
+    "socials": {
+      "github": "GitHub",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "email": "Correo electrónico"
+    }
+  },
+  "sections": {
+    "experience": "Educación y Participación",
+    "projects": "Proyectos",
+    "certifications": "Certificaciones"
+  },
+  "experience": [
+    {
+      "id": "usc",
+      "name": "Universidade de Santiago de Compostela",
+      "logo": "/logo_usc.webp",
+      "logoAlt": "Logotipo de Universidade de Santiago de Compostela",
+      "url": "https://www.usc.gal",
+      "summaryPeriod": "En curso",
+      "roles": [
+        {
+          "title": "Grado en Ingeniería Informática, Ingeniería del Software",
+          "period": "sep. 2024 – jun. 2028"
+        }
+      ]
+    },
+    {
+      "id": "cerna-org",
+      "name": "Cerna Pensamento",
+      "logo": "/logo_cerna.png",
+      "logoAlt": "Logotipo de Cerna Pensamento",
+      "url": "https://cernapensamento.org/gl",
+      "summaryPeriod": "Actual",
+      "roles": [
+        {
+          "title": "Participación en la organización",
+          "period": "jul. 2026 – actualidad"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cerna-web",
+      "name": "Cerna Pensamento",
+      "description": "Sitio web de la asociación Cerna Pensamento",
+      "date": "jul. 2026",
+      "url": "https://cernapensamento.org/gl",
+      "logo": "/logo_cerna.png",
+      "logoAlt": "Logotipo de Cerna Pensamento"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cambridge-c1",
+      "title": "Certificate in Advanced English, CEFR Level C1",
+      "issuer": "Cambridge University Press and Assessment English",
+      "date": "jul. 2023",
+      "logo": "/logo_cambridge.png",
+      "logoAlt": "Logotipo de Cambridge English"
+    }
+  ],
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o ha sido movida.",
+    "backHome": "Volver al inicio"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Pablo Araújo",
+    "description": "Personal portfolio of Pablo Araújo Rodríguez."
+  },
+  "controls": {
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme",
+    "switchLanguage": "Cambiar a español"
+  },
+  "profile": {
+    "name": "Pablo Araújo",
+    "handle": "@Pabl0125",
+    "subtitle": "software engineering student",
+    "bio": "",
+    "socials": {
+      "github": "GitHub",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "email": "Email"
+    }
+  },
+  "sections": {
+    "experience": "Education & Involvement",
+    "projects": "Projects",
+    "certifications": "Certifications"
+  },
+  "experience": [
+    {
+      "id": "usc",
+      "name": "Universidade de Santiago de Compostela",
+      "logo": "/logo_usc.webp",
+      "logoAlt": "Universidade de Santiago de Compostela logo",
+      "url": "https://www.usc.gal",
+      "summaryPeriod": "In progress",
+      "roles": [
+        {
+          "title": "B.Sc. in Computer Engineering, Software Engineering",
+          "period": "Sep 2024 – Jun 2028"
+        }
+      ]
+    },
+    {
+      "id": "cerna-org",
+      "name": "Cerna Pensamento",
+      "logo": "/logo_cerna.png",
+      "logoAlt": "Cerna Pensamento logo",
+      "url": "https://cernapensamento.org/gl",
+      "summaryPeriod": "Active",
+      "roles": [
+        {
+          "title": "Member & Organization Participation",
+          "period": "Jul 2026 – present"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cerna-web",
+      "name": "Cerna Pensamento",
+      "description": "Website for the Cerna Pensamento association",
+      "date": "Jul 2026",
+      "url": "https://cernapensamento.org/gl",
+      "logo": "/logo_cerna.png",
+      "logoAlt": "Cerna Pensamento logo"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cambridge-c1",
+      "title": "Certificate in Advanced English, CEFR Level C1",
+      "issuer": "Cambridge University Press and Assessment English",
+      "date": "Jul 2023",
+      "logo": "/logo_cambridge.png",
+      "logoAlt": "Cambridge English logo"
+    }
+  ],
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to home"
+  }
+}
